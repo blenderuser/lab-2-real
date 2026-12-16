@@ -28,8 +28,8 @@ set "PATH=%PHP_HOME%;%PATH%"
 "%PHP_EXE%" -n -d "extension_dir=%PHP_HOME%\ext" -d extension=pdo_sqlite -d extension=curl -d "curl.cainfo=%CERT_FILE%" "%LAB_ROOT%index.php" init
 if errorlevel 1 goto failure
 
-echo API: http://localhost:8000/mycountries/v1.1/getcountrieslist
-start "" /b powershell -NoProfile -Command "Start-Sleep -Seconds 2; Start-Process 'http://localhost:8000/mycountries/v1.1/getcountrieslist'"
+echo Site: http://localhost:8000/
+start "" /b powershell -NoProfile -Command "Start-Sleep -Seconds 2; Start-Process 'http://localhost:8000/'"
 "%PHP_EXE%" -n -d "extension_dir=%PHP_HOME%\ext" -d extension=pdo_sqlite -d extension=curl -d "curl.cainfo=%CERT_FILE%" -S 127.0.0.1:8000 -t "%LAB_ROOT%." "%LAB_ROOT%index.php"
 pause
 exit /b

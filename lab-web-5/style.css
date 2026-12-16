@@ -1,0 +1,15 @@
+:root { color-scheme: light dark; --bg: light-dark(#eef4f6, #0f1d26); --card: light-dark(#fff, #172935);
+  --text: light-dark(#14303f, #e3eef2); --line: light-dark(#cbdde3, #2b4352); --head: light-dark(#14516b, #0a3143); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 32px 16px; }
+h1 { margin: 0 0 20px; font: 700 2.2rem Georgia, serif; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; }
+input, select { padding: 9px 12px; font: inherit; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 6px; }
+input { flex: 1 1 240px; }
+.table { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--line); }
+th { background: var(--head); color: #fff; }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td img { display: block; width: 40px; height: 27px; object-fit: contain; }

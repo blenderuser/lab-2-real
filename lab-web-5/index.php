@@ -314,6 +314,13 @@ try {
         sendJSON($countries->fetchAll());
     }
 
+    if ($route === $api . '/getcountries') {
+        $countries = $db->query(
+            'SELECT id, name, capital, population, region, area, flag_url FROM countries ORDER BY name ASC'
+        );
+        sendJSON($countries->fetchAll());
+    }
+
     sendJSON(['error' => 'Адресу не знайдено'], 404);
 } catch (Throwable $error) {
     sendJSON(['error' => 'Помилка роботи з базою даних'], 500);
