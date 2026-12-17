@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Країни світу</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Країни світу</h1>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Назва країни або столиці" aria-label="Пошук">
+      <select id="region" aria-label="Регіон"><option value="">Усі регіони</option></select>
+      <select id="sort" aria-label="Сортування">
+        <option value="name">За назвою</option>
+        <option value="population">За населенням</option>
+        <option value="area">За площею</option>
+      </select>
+    </div>
+    <p id="status" role="status">Завантаження…</p>
+    <div class="table">
+      <table>
+        <thead>
+          <tr><th>Прапор</th><th>Країна</th><th>Столиця</th><th>Регіон</th><th class="num">Населення</th><th class="num">Площа, км²</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
